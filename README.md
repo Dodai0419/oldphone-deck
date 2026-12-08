@@ -8,7 +8,7 @@
 
 Works with **Claude Code** and **Codex**.
 
-![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![Status: prototype](https://img.shields.io/badge/status-prototype-orange.svg) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![Status: prototype](https://img.shields.io/badge/status-prototype-orange.svg) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen.svg) [![CI](https://github.com/Dodai0419/oldphone-deck/actions/workflows/ci.yml/badge.svg)](https://github.com/Dodai0419/oldphone-deck/actions/workflows/ci.yml)
 
 <img src="assets/phone.png" alt="The panel on a phone-sized screen: clock, CPU, RAM, disk, uptime, two Claude Code sessions and nine touch buttons" width="360">
 
