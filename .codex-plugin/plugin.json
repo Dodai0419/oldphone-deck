@@ -1,0 +1,27 @@
+{
+  "name": "oldphone-deck",
+  "version": "0.1.0",
+  "description": "Turn any old phone into a desk panel for your PC: stats, live Claude Code sessions, touch buttons. One Python file.",
+  "author": {
+    "name": "Dodai0419"
+  },
+  "repository": "https://github.com/Dodai0419/oldphone-deck",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "android",
+    "stream-deck",
+    "dashboard",
+    "old-phone"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Oldphone Deck",
+    "shortDescription": "Turn any old phone into a desk panel for your PC: stats, live Claude Code sessions, touch buttons. One Python file.",
+    "category": "Coding",
+    "defaultPrompt": [
+      "Turn my old phone into a desk panel for this PC."
+    ]
+  }
+}

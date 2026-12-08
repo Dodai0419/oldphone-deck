@@ -1,0 +1,13 @@
+{
+  "name": "oldphone-deck",
+  "plugins": [
+    {
+      "name": "oldphone-deck",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "category": "Coding"
+    }
+  ]
+}

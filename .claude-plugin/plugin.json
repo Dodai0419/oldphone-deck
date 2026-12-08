@@ -1,0 +1,8 @@
+{
+  "name": "oldphone-deck",
+  "description": "Turn any old phone into a desk panel for your PC: stats, live Claude Code sessions, touch buttons. One Python file.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Dodai0419"
+  }
+}

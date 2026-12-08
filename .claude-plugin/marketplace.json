@@ -1,0 +1,13 @@
+{
+  "name": "oldphone-deck",
+  "owner": {
+    "name": "Dodai0419"
+  },
+  "plugins": [
+    {
+      "name": "oldphone-deck",
+      "source": "./",
+      "description": "Turn any old phone into a desk panel for your PC: stats, live Claude Code sessions, touch buttons. One Python file."
+    }
+  ]
+}
